@@ -5,7 +5,7 @@
  *
  * Submitted by: Prafull Joshi
  * Class Roll No.: 43
- * Submitted to: Ms. Shivani Sisodia
+ * Submitted to: Ms. Vaibhavi Kaushik
  * Session: 2026-27
  *
  * Version: 1.2
@@ -419,7 +419,7 @@ void module_about(void) {
     printf("Class Roll No: 43\n");
     printf("Programme    : BCA - I Year\n");
     printf("Session      : 2026-27\n\n");
-    printf("Submitted to : Ms. Shivani Sisodia\n");
+    printf("Submitted to : Ms. Vaibhavi Kaushik\n");
     printf("Course       : Programming in C Lab (BCA-C112)\n");
     printf("Institute    : Uttaranchal School of Computing Sciences\n");
     printf("               Uttaranchal University, Dehradun\n\n");

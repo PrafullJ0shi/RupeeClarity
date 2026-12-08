@@ -18,7 +18,7 @@ tests=[
  ("8 Story",         "8\n10000\n10\n2\n1\n\n0\n", ["(Rs 1000.00)","Rs 100.00 extra"]),
  ("9 Report",        "9\n10000\n10\n2\n1\n\n0\n", ["Report saved successfully"]),
  ("10 Formula",      "10\n\n0\n", ["RULE OF 72","Years to double ≈ 72 / R"]),
- ("11 About",        "11\n\n0\n", ["Class Roll No: 43","Ms. Shivani Sisodia"]),
+ ("11 About",        "11\n\n0\n", ["Class Roll No: 43","Ms. Vaibhavi Kaushik"]),
  ("0 Exit",          "0\n", ["Thank you for using RupeeClarity."]),
  ("CI monthly",      "2\n10000\n10\n2\n4\n\n0\n", ["Compound Interest : Rs 2203.91"]),
  ("single ENTER back to menu", "10\n\n0\n", ["Thank you for using RupeeClarity."]),
