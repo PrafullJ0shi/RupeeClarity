@@ -325,7 +325,7 @@ Planned for V2, not shipped. The roadmap above lists small additions; V2 widens 
 
 Developed as the mini project for **Programming in C Lab (BCA-C112)**, BCA-I, session 2026-27, at the Uttaranchal School of Computing Sciences (USCS), Uttaranchal University, Dehradun.
 
-- **Guide:** Ms. Shivani Sisodia
+- **Guide:** Ms. Vaibhavi Kaushik
 - **Author:** Prafull Joshi — BCA-I, Section E, Class Roll No. 43
 
 The current project report, in the new format for *Application Development Using 'C'*, is [`docs/RupeeClarity_Project_Report.pdf`](docs/RupeeClarity_Project_Report.pdf). All project documents can be read in the browser with the site's own PDF reader: **[open the document reader](https://prafullj0shi.github.io/RupeeClarity/documents.html)**. Earlier editions of the report are kept in [`docs/archive/`](docs/archive/).
