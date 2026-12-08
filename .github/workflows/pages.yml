@@ -27,6 +27,13 @@ jobs:
           mkdir -p _site
           cp -r web/. _site/
           rm -f _site/build.sh
+          # PDFs for the in-house reader (reader.html). Copied from docs/ so the
+          # files are served from the Pages origin itself, with no GitHub blob or
+          # raw.githubusercontent fetch.
+          mkdir -p _site/docs/archive
+          find docs -maxdepth 1 -name '*.pdf' -exec cp {} _site/docs/ \;
+          find docs/archive -maxdepth 1 -name '*.pdf' -exec cp {} _site/docs/archive/ \;
+          ls -la _site/docs _site/docs/archive
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5

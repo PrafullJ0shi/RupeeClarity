@@ -1,0 +1,55 @@
+{
+  "documents": [
+    {
+      "id": "report",
+      "title": "Project Report",
+      "edition": "New format, December 2026",
+      "description": "RupeeClarity: Interest Simulation and Wealth Explanation System. Project report for Application Development Using 'C', following the USCS project documentation guidelines of 5 November 2026.",
+      "file": "docs/RupeeClarity_Project_Report.pdf",
+      "pages": 33,
+      "size": "1.0 MB",
+      "latest": true
+    },
+    {
+      "id": "documentation",
+      "title": "Project Documentation",
+      "edition": "USCS BCA-I format, 23 November 2026",
+      "description": "Earlier project report in the USCS BCA-I documentation format, with the TCS and Infosys company profiles.",
+      "file": "docs/RupeeClarity_Project_Documentation.pdf",
+      "pages": 30,
+      "size": "1012 KB",
+      "latest": false
+    },
+    {
+      "id": "synopsis",
+      "title": "Project Synopsis",
+      "edition": "22 November 2026",
+      "description": "Synopsis submitted before the project: problem, objectives, scope and plan.",
+      "file": "docs/RupeeClarity_Synopsis.pdf",
+      "pages": 20,
+      "size": "349 KB",
+      "latest": false
+    },
+    {
+      "id": "presentation",
+      "title": "Presentation",
+      "edition": "22 November 2026",
+      "description": "Slide deck for the project presentation (16:9 slides).",
+      "file": "docs/RupeeClarity_Presentation.pdf",
+      "pages": 16,
+      "size": "187 KB",
+      "latest": false
+    },
+    {
+      "id": "report-2026-11-22",
+      "title": "Project Report (previous edition)",
+      "edition": "Archived, 22 November 2026",
+      "description": "The earlier long-form project report, kept for reference in docs/archive/.",
+      "file": "docs/archive/RupeeClarity_Project_Report_2026-11-22.pdf",
+      "pages": 116,
+      "size": "5.6 MB",
+      "latest": false,
+      "archived": true
+    }
+  ]
+}

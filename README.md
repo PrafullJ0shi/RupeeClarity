@@ -247,18 +247,22 @@ RupeeClarity/
 │   ├── index.html, app.js, style.css
 │   ├── rupeeclarity.js, rupeeclarity.wasm   # built by web/build.sh
 │   ├── build.sh
-│   └── vendor/                   # xterm.js (MIT)
+│   ├── documents.html, documents.js   # document list
+│   ├── reader.html, reader.js    # in-house PDF reader (pdf.js, vendored)
+│   ├── docs.css, documents.json  # reader styles and document list
+│   ├── fonts/                    # Source Serif Pro, IBM Plex Sans (OFL)
+│   └── vendor/                   # xterm.js (MIT), pdf.js (Apache-2.0)
 ├── tests/
 │   └── test_cli.py               # scripted tests of every module and invalid input
 ├── docs/
-│   ├── RupeeClarity_Project_Report.docx
-│   ├── RupeeClarity_Project_Report.pdf
+│   ├── RupeeClarity_Project_Report.pdf   # current project report (new format, Dec 2026)
 │   ├── RupeeClarity_Project_Documentation.docx
 │   ├── RupeeClarity_Project_Documentation.pdf
 │   ├── RupeeClarity_Synopsis.docx
 │   ├── RupeeClarity_Synopsis.pdf
 │   ├── RupeeClarity_Presentation.pptx
 │   ├── RupeeClarity_Presentation.pdf
+│   ├── archive/                  # earlier editions of the project report (PDF and DOCX, 22 Nov 2026)
 │   ├── demo/
 │   │   ├── RupeeClarity_Demo.mp4     # full feature demo video
 │   │   └── demo-preview.gif          # short preview used in this README
@@ -323,14 +327,15 @@ Developed as the mini project for **Programming in C Lab (BCA-C112)**, BCA-I, se
 - **Guide:** Ms. Shivani Sisodia
 - **Author:** Prafull Joshi — BCA-I, Section E, Class Roll No. 43
 
-The full project report (analysis, design diagrams, test cases, security notes and source listing) is in [`docs/`](docs/).
+The current project report, in the new format for *Application Development Using 'C'*, is [`docs/RupeeClarity_Project_Report.pdf`](docs/RupeeClarity_Project_Report.pdf). All project documents can be read in the browser with the site's own PDF reader: **[open the document reader](https://prafullj0shi.github.io/RupeeClarity/documents.html)**. Earlier editions of the report are kept in [`docs/archive/`](docs/archive/).
 
 | Document | Formats |
 |---|---|
-| Project Report | [PDF](docs/RupeeClarity_Project_Report.pdf) · [DOCX](docs/RupeeClarity_Project_Report.docx) |
-| Project Documentation (USCS BCA-I format) | [PDF](docs/RupeeClarity_Project_Documentation.pdf) · [DOCX](docs/RupeeClarity_Project_Documentation.docx) |
-| Project Synopsis | [PDF](docs/RupeeClarity_Synopsis.pdf) · [DOCX](docs/RupeeClarity_Synopsis.docx) |
-| Presentation | [PDF](docs/RupeeClarity_Presentation.pdf) · [PPTX](docs/RupeeClarity_Presentation.pptx) |
+| **Project Report (new format, current)** | [Read online](https://prafullj0shi.github.io/RupeeClarity/reader.html?doc=report) · [PDF](docs/RupeeClarity_Project_Report.pdf) |
+| Project Documentation (USCS BCA-I format) | [Read online](https://prafullj0shi.github.io/RupeeClarity/reader.html?doc=documentation) · [PDF](docs/RupeeClarity_Project_Documentation.pdf) · [DOCX](docs/RupeeClarity_Project_Documentation.docx) |
+| Project Synopsis | [Read online](https://prafullj0shi.github.io/RupeeClarity/reader.html?doc=synopsis) · [PDF](docs/RupeeClarity_Synopsis.pdf) · [DOCX](docs/RupeeClarity_Synopsis.docx) |
+| Presentation | [Read online](https://prafullj0shi.github.io/RupeeClarity/reader.html?doc=presentation) · [PDF](docs/RupeeClarity_Presentation.pdf) · [PPTX](docs/RupeeClarity_Presentation.pptx) |
+| Project Report (previous edition, 22 Nov 2026) | [Read online](https://prafullj0shi.github.io/RupeeClarity/reader.html?doc=report-2026-11-22) · [PDF](docs/archive/RupeeClarity_Project_Report_2026-11-22.pdf) · [DOCX](docs/archive/RupeeClarity_Project_Report_2026-11-22.docx) |
 
 ## License
 

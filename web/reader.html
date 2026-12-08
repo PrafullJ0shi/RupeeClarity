@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF reader · RupeeClarity</title>
+  <meta name="description" content="In-house PDF reader for the RupeeClarity project documents.">
+  <meta name="author" content="Prafull Joshi">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23161616'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='%23F7F5EF' font-family='Georgia,serif'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="reader">
+  <a class="skip-link" href="#desk">Skip to document</a>
+  <header class="reader-bar">
+    <div class="reader-bar-inner">
+      <div class="rb-left">
+        <a class="rb-back" href="documents.html">&larr; All documents</a>
+        <h1 class="rb-title" id="doc-title">Loading&hellip;</h1>
+      </div>
+      <div class="controls" role="toolbar" aria-label="Reader controls">
+        <div class="ctl-group">
+          <button type="button" class="ctl" id="prev" aria-label="Previous page" title="Previous page (Left arrow)">&larr;</button>
+          <label class="sr-only" for="page-input">Page</label>
+          <input class="page-input" id="page-input" type="number" inputmode="numeric" min="1" value="1" aria-label="Page number">
+          <span class="page-total" id="page-total">/ &ndash;</span>
+          <button type="button" class="ctl" id="next" aria-label="Next page" title="Next page (Right arrow)">&rarr;</button>
+        </div>
+        <div class="ctl-group">
+          <button type="button" class="ctl" id="zoom-out" aria-label="Zoom out" title="Zoom out (-)">&minus;</button>
+          <span class="zoom-level" id="zoom-level" aria-live="polite">100%</span>
+          <button type="button" class="ctl" id="zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button>
+          <button type="button" class="ctl" id="fit-width" aria-pressed="true" title="Fit width (0)">Fit width</button>
+        </div>
+        <div class="ctl-group">
+          <a class="ctl" id="download" href="#" download>Download</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="desk" id="desk" tabindex="-1">
+    <div class="status" id="status" role="status">
+      <p class="progress-line" id="status-text">Loading document&hellip;</p>
+    </div>
+    <div class="pages" id="pages" hidden></div>
+  </main>
+
+  <script type="module" src="reader.js"></script>
+</body>
+</html>
