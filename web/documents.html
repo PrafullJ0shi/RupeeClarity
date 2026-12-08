@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Documents · RupeeClarity</title>
-  <meta name="description" content="Project documents for RupeeClarity by Prafull Joshi, read in the browser with the in-house PDF reader.">
+  <meta name="description" content="Project documents for RupeeClarity by Prafull Joshi, read in the browser with the site's own PDF reader.">
   <meta name="author" content="Prafull Joshi">
   <meta name="theme-color" content="#F7F5EF">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23161616'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='%23F7F5EF' font-family='Georgia,serif'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="docs.css">
 </head>
 <body>
@@ -16,8 +17,9 @@
     <div class="masthead-inner">
       <a class="site-name" href="./">RupeeClarity</a>
       <nav aria-label="Site">
-        <a href="./">Project site</a>
+        <a href="./">Home</a>
         <a href="documents.html" aria-current="page">Documents</a>
+        <a href="reader.html?doc=report">Reader</a>
         <a href="https://github.com/PrafullJ0shi/RupeeClarity">GitHub</a>
       </nav>
     </div>
@@ -26,7 +28,7 @@
   <main id="main" class="list-main">
     <p class="kicker">Project documents</p>
     <h1>RupeeClarity: reports and slides</h1>
-    <p class="standfirst">Every PDF in the project repository, opened in this site's own reader. Nothing is fetched from GitHub's file viewer.</p>
+    <p class="standfirst">Every PDF in the project repository, opened in this site's own reader. Nothing is fetched from GitHub's file viewer. <a href="reader.html?doc=report">Read the latest report</a>, or choose a document below.</p>
 
     <table class="doc-table" id="doc-table">
       <thead>
@@ -38,9 +40,7 @@
         </tr>
       </thead>
       <tbody id="doc-rows">
-        <noscript>
-          <tr><td colspan="4">The list needs JavaScript. The files are in the <a href="https://github.com/PrafullJ0shi/RupeeClarity/tree/main/docs">docs folder on GitHub</a>.</td></tr>
-        </noscript>
+        <tr><td colspan="4">Loading the document list&hellip; Without JavaScript, open the <a href="docs/RupeeClarity_Project_Report.pdf">latest report PDF</a> directly.</td></tr>
       </tbody>
     </table>
 
@@ -48,8 +48,9 @@
   </main>
 
   <footer class="site-foot">
-    <div>
+    <div class="site-foot-inner">
       <p>Prafull Joshi, BCA-I, Class Roll No. 43, Uttaranchal School of Computing Sciences, Uttaranchal University.</p>
+      <p><a href="./">Home</a> · <a href="https://github.com/PrafullJ0shi/RupeeClarity">Source on GitHub</a> · <a href="https://github.com/PrafullJ0shi/RupeeClarity/blob/main/LICENSE">MIT licence</a></p>
     </div>
   </footer>
 

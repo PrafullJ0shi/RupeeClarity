@@ -2,75 +2,233 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>RupeeClarity — Interest that Talks Back</title>
-  <meta name="description" content="Prafull Joshi: a menu-driven C program that calculates, compares and explains Simple and Compound Interest in Indian Rupees. Run it in the browser, or download it for Windows, macOS, Linux and Android.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RupeeClarity: Interest Simulation and Wealth Explanation System</title>
+  <meta name="description" content="Prafull Joshi's BCA-I project: a menu-driven C program that calculates, compares and explains Simple and Compound Interest in Indian rupees. Run it in the browser, read the project report, or download it for Windows, macOS, Linux and Android.">
   <meta name="author" content="Prafull Joshi">
-  <meta name="theme-color" content="#10233A">
-  <meta property="og:title" content="RupeeClarity — Interest that Talks Back">
-  <meta property="og:description" content="Prafull Joshi. The original C program, compiled to WebAssembly. Run it in your browser — no install, no sign-in.">
+  <meta name="theme-color" content="#F7F5EF">
+  <meta property="og:title" content="RupeeClarity: Interest Simulation and Wealth Explanation System">
+  <meta property="og:description" content="Prafull Joshi. A C program that shows the working behind simple and compound interest. Runs in the browser; the project report is online.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310233A'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='%23E0C37A' font-family='Georgia,serif' font-weight='700'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@144,500;144,650&amp;family=Public+Sans:wght@400;600&amp;display=swap">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23161616'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' fill='%23F7F5EF' font-family='Georgia,serif'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+  <script>document.documentElement.className += " js";</script>
   <link rel="stylesheet" href="vendor/xterm.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="#top">
-        <span class="mark" aria-hidden="true">₹</span>
-        <span>RupeeClarity</span>
-      </a>
-      <nav class="site-nav" aria-label="Page sections">
-        <a href="#run">Run</a>
-        <a href="#modules">Modules</a>
-        <a href="#example">Example</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#demo">Demo</a>
-        <a href="#downloads">Download</a>
-        <a href="#documents">Documents</a>
-        <a href="https://github.com/PrafullJ0shi/RupeeClarity" target="_blank" rel="noopener">GitHub</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="site-name" href="./">RupeeClarity</a>
+      <nav aria-label="Site">
+        <a href="./" aria-current="page">Home</a>
+        <a href="documents.html">Documents</a>
+        <a href="reader.html?doc=report">Reader</a>
+        <a href="https://github.com/PrafullJ0shi/RupeeClarity">GitHub</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="site-title">
-      <p class="eyebrow">Prafull Joshi</p>
-      <h1 id="site-title">RupeeClarity</h1>
-      <p class="tagline">Interest that Talks Back</p>
-      <p class="lede">A menu-driven C program that calculates, compares and explains Simple Interest and Compound Interest in Indian Rupees — without hiding the working.</p>
+  <main id="main" class="page">
+    <section class="title-block" aria-labelledby="site-title">
+      <p class="kicker">BCA-I project report · session 2026-27</p>
+      <h1 id="site-title">RupeeClarity: Interest Simulation and Wealth Explanation System</h1>
       <ul class="byline">
-        <li>Prafull Joshi · BCA-I · Roll No. 43</li>
+        <li>Prafull Joshi, BCA-I, Section E, Class Roll No. 43</li>
         <li>Guide: Ms. Shivani Sisodia</li>
-        <li>BCA Project · Uttaranchal School of Computing Sciences, Uttaranchal University</li>
+        <li>Uttaranchal School of Computing Sciences, Uttaranchal University, Dehradun</li>
+        <li>Version 1.2.0 · MIT licence</li>
       </ul>
-      <p class="hero-actions">
-        <a class="btn primary" href="#run">Run in browser</a>
-        <a class="btn ghost" href="https://github.com/PrafullJ0shi/RupeeClarity" target="_blank" rel="noopener">View on GitHub</a>
+      <p class="actions-row">
+        <a class="btn primary" href="reader.html?doc=report">Read the latest report</a>
+        <a class="btn" href="documents.html">All documents</a>
+        <a class="btn" href="#try">Run it in your browser</a>
+        <a class="btn" href="https://github.com/PrafullJ0shi/RupeeClarity">Source on GitHub</a>
       </p>
     </section>
 
-    <section class="run" id="run" aria-labelledby="run-title">
-      <div class="section-inner">
-        <p class="section-kicker">Try it now</p>
-        <h2 id="run-title">Run in browser</h2>
-        <p class="section-lead">The original C program, compiled to WebAssembly. It runs entirely on your device — no install, no sign-in, and nothing is sent anywhere. Click the terminal and type, or use the box and buttons below (best on a phone).</p>
+    <section class="abstract" aria-labelledby="abstract-title">
+      <p class="kicker" id="abstract-title">Abstract</p>
+      <p>RupeeClarity is a menu-driven program written in C. It calculates Simple Interest and Compound Interest in Indian rupees, compares them for the same principal, rate and time, and prints the working behind each figure instead of only the answer. It is one portable C99 file that uses only the standard library. This site runs the same source in your browser, compiled to WebAssembly, and hosts the project reports.</p>
+    </section>
+
+    <nav class="contents" aria-label="Contents">
+      <ol>
+        <li><a href="#what"><span class="n">1</span>What it does</a></li>
+        <li><a href="#how"><span class="n">2</span>How it works</a></li>
+        <li><a href="#features"><span class="n">3</span>Features</a></li>
+        <li><a href="#try"><span class="n">4</span>Run it</a></li>
+        <li><a href="#output"><span class="n">5</span>Sample output</a></li>
+        <li><a href="#figures"><span class="n">6</span>Screenshots and demo</a></li>
+        <li><a href="#documents"><span class="n">7</span>Documents</a></li>
+        <li><a href="#build"><span class="n">8</span>Build and download</a></li>
+        <li><a href="#limits"><span class="n">9</span>Limitations</a></li>
+      </ol>
+    </nav>
+
+    <section class="sec reveal" id="what" aria-labelledby="what-title">
+      <header class="sec-head"><span class="sec-no">Section 1</span><h2 id="what-title">What it does</h2></header>
+      <div class="sec-body">
+        <div class="prose">
+          <p class="lead">Most interest calculators print one number. RupeeClarity prints the number and the reason for it.</p>
+          <p>You enter a principal P in rupees, a rate R in percent per year and a time T in years. For compound interest you also choose how often interest is added: yearly, half-yearly, quarterly or monthly. The program shows simple and compound interest side by side, builds a year-by-year table so the growing gap is visible, and explains in plain words why compounding pays more: last year&rsquo;s interest starts earning interest.</p>
+          <p>Every input is checked, and a plain-text report of any calculation can be saved.</p>
+        </div>
+
+        <h3>Worked example</h3>
+        <p>Principal ₹10,000 at 10% a year for 2 years, compounded yearly. This is the output of module 3, Compare SI vs CI.</p>
+        <table class="rtable compare">
+          <caption>Table 1. P = ₹10,000, R = 10%, T = 2 years, yearly compounding</caption>
+          <thead><tr><th scope="col">Quantity</th><th scope="col">Simple interest</th><th scope="col">Compound interest</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Interest earned</th><td class="num" data-label="Simple interest">₹2,000.00</td><td class="num" data-label="Compound interest">₹2,100.00</td></tr>
+            <tr><th scope="row">Final amount</th><td class="num" data-label="Simple interest">₹12,000.00</td><td class="num" data-label="Compound interest">₹12,100.00</td></tr>
+            <tr class="focus"><th scope="row">Extra from compounding</th><td class="num" data-label="Simple interest">&mdash;</td><td class="num" data-label="Compound interest">₹100.00</td></tr>
+          </tbody>
+        </table>
+        <p>The extra ₹100 is not a rounding error: it is the first year&rsquo;s ₹1,000 interest earning 10% in the second year.</p>
+
+        <h3>Formulas used</h3>
+        <table class="rtable formulas">
+          <caption>Table 2. P = principal (₹), R = annual rate (%), T = time (years), n = compounding periods per year (1, 2, 4 or 12)</caption>
+          <tbody>
+            <tr><th scope="row">Simple interest</th><td><code>SI = (P × R × T) / 100</code></td></tr>
+            <tr><th scope="row">Compound amount</th><td><code>A = P × (1 + R / (100 × n))^(n × T)</code></td></tr>
+            <tr><th scope="row">Compound interest</th><td><code>CI = A − P</code></td></tr>
+            <tr><th scope="row">Rule of 72</th><td><code>years to double ≈ 72 / R</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec reveal" id="how" aria-labelledby="how-title">
+      <header class="sec-head"><span class="sec-no">Section 2</span><h2 id="how-title">How it works</h2></header>
+      <div class="sec-body">
+        <div class="split">
+          <div class="prose">
+            <p>The program is one file of about 480 lines, <code>src/rupeeclarity.c</code>. It reads one line at a time, checks it, and hands valid numbers to the module the user chose.</p>
+            <ul>
+              <li><b>Input check.</b> Every answer is read as a whole line and converted with <code>strtol</code> or <code>strtod</code>. Entries such as <code>2.5</code> at the menu, <code>12abc</code>, <code>inf</code>, <code>nan</code>, an empty line or an over-long line are refused with a message and the question is asked again.</li>
+              <li><b>Menu loop.</b> A number from 0 to 11 picks a module. After each module one Enter returns to the menu. End of input exits cleanly.</li>
+              <li><b>Calculation modules.</b> Modules 1 to 8 do the arithmetic and print the working. Module 9 writes the report file. Modules 10 and 11 show reference text.</li>
+              <li><b>Two builds from one file.</b> <code>gcc</code> builds it for Windows, macOS, Linux and Android (Termux). Emscripten builds it to WebAssembly for this site, where xterm.js shows the output and an input box sends lines to the program. Only the line reader and screen clearing differ, behind <code>#ifdef __EMSCRIPTEN__</code>.</li>
+              <li><b>Tests.</b> <code>tests/test_cli.py</code> feeds scripted input to every module and to the invalid-input cases. CI compiles with <code>-Wall -Wextra -Werror</code> on Linux, macOS and Windows.</li>
+            </ul>
+          </div>
+          <figure class="arch-fig">
+            <div class="plate">
+<svg class="arch" viewBox="0 0 360 600" width="360" height="600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="architecture-title architecture-desc">
+  <title id="architecture-title">RupeeClarity architecture</title>
+  <desc id="architecture-desc">One C source file reads typed lines from a native or browser terminal, checks them, runs a menu loop and the calculation modules, then prints the working and can write a report file.</desc>
+  <defs>
+    <marker id="architecture-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#55524B"/></marker>
+    <marker id="architecture-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9E2B1E"/></marker>
+  </defs>
+  <rect width="360" height="600" fill="#FFFFFF"/>
+
+  <!-- zone: one source file -->
+  <rect x="8" y="120" width="344" height="416" rx="0" fill="none" stroke="#55524B" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="16" y="114" width="96" height="12" fill="#FFFFFF"/>
+  <text x="20" y="123" fill="#55524B" font-size="8" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" letter-spacing="0.14em">RUPEECLARITY.C</text>
+
+  <!-- arrows first -->
+  <path d="M88,72 V100 Q88,108 96,108 H144 Q152,108 152,116 V152" fill="none" stroke="#55524B" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+  <path d="M272,72 V100 Q272,108 264,108 H216 Q208,108 208,116 V152" fill="none" stroke="#55524B" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+  <line x1="180" y1="208" x2="180" y2="240" stroke="#55524B" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+  <line x1="180" y1="296" x2="180" y2="328" stroke="#9E2B1E" stroke-width="1.2" marker-end="url(#architecture-arrow-accent)"/>
+  <path d="M152,384 V432 Q152,440 144,440 H96 Q88,440 88,448 V464" fill="none" stroke="#55524B" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+  <path d="M208,384 V432 Q208,440 216,440 H264 Q272,440 272,448 V464" fill="none" stroke="#55524B" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+
+  <!-- nodes -->
+  <rect x="8" y="16" width="160" height="56" rx="6" fill="#FFFFFF"/>
+  <rect x="8" y="16" width="160" height="56" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="88" y="42" fill="#161616" font-size="12" font-weight="600" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" text-anchor="middle">Native terminal</text>
+  <text x="88" y="58" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">gcc build</text>
+
+  <rect x="192" y="16" width="160" height="56" rx="6" fill="#FFFFFF"/>
+  <rect x="192" y="16" width="160" height="56" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="272" y="42" fill="#161616" font-size="12" font-weight="600" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" text-anchor="middle">Browser terminal</text>
+  <text x="272" y="58" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">WebAssembly + xterm.js</text>
+
+  <rect x="96" y="152" width="168" height="56" rx="6" fill="#FFFFFF"/>
+  <rect x="96" y="152" width="168" height="56" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="180" y="178" fill="#161616" font-size="12" font-weight="600" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" text-anchor="middle">Input check</text>
+  <text x="180" y="194" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">read_line, strtol, strtod</text>
+
+  <rect x="96" y="240" width="168" height="56" rx="6" fill="#FFFFFF"/>
+  <rect x="96" y="240" width="168" height="56" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="180" y="266" fill="#161616" font-size="12" font-weight="600" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" text-anchor="middle">Menu loop</text>
+  <text x="180" y="282" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">choices 0 to 11</text>
+
+  <rect x="96" y="328" width="168" height="56" rx="6" fill="#FFFFFF"/>
+  <rect x="96" y="328" width="168" height="56" rx="6" fill="#9E2B1E" fill-opacity="0.08" stroke="#9E2B1E" stroke-width="1.2"/>
+  <text x="180" y="354" fill="#161616" font-size="12" font-weight="600" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" text-anchor="middle">Calculation modules</text>
+  <text x="180" y="370" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">SI, CI, table, rule of 72</text>
+
+  <rect x="8" y="464" width="160" height="56" rx="6" fill="#FFFFFF"/>
+  <rect x="8" y="464" width="160" height="56" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="88" y="490" fill="#161616" font-size="12" font-weight="600" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" text-anchor="middle">Printed working</text>
+  <text x="88" y="506" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">shown in the terminal</text>
+
+  <rect x="192" y="464" width="160" height="56" rx="6" fill="#FFFFFF"/>
+  <rect x="192" y="464" width="160" height="56" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="272" y="490" fill="#161616" font-size="12" font-weight="600" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" text-anchor="middle">Report file</text>
+  <text x="272" y="506" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace" text-anchor="middle">rupeeclarity_report.txt</text>
+
+  <!-- legend -->
+  <line x1="8" y1="560" x2="352" y2="560" stroke="#CFC9BB" stroke-width="0.8"/>
+  <text x="8" y="580" fill="#55524B" font-size="8" font-family="IBM Plex Sans, Helvetica Neue, Arial, sans-serif" letter-spacing="0.14em">LEGEND</text>
+  <rect x="68" y="571" width="12" height="12" rx="2" fill="#9E2B1E" fill-opacity="0.08" stroke="#9E2B1E" stroke-width="1"/>
+  <text x="86" y="580" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace">calculation</text>
+  <line x1="164" y1="577" x2="184" y2="577" stroke="#55524B" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="190" y="580" fill="#55524B" font-size="9" font-family="ui-monospace, Menlo, Consolas, monospace">one source file</text>
+</svg>
+            </div>
+            <figcaption><b>Figure 1.</b> How a typed line reaches a result. The red box is where the calculation happens; the dashed line encloses the single source file.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec reveal" id="features" aria-labelledby="features-title">
+      <header class="sec-head"><span class="sec-no">Section 3</span><h2 id="features-title">Features</h2></header>
+      <div class="sec-body">
+        <p>Eleven modules, each a numbered choice on the main menu, plus 0 to exit. Values are entered as principal (P) in rupees, rate (R) in percent and time (T) in years. Compound interest modules also ask for a compounding frequency.</p>
+        <table class="rtable modules">
+          <caption>Table 3. Menu modules</caption>
+          <thead><tr><th scope="col">Module</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-no="1">Simple Interest Lab</th><td>Calculates simple interest and the total amount, and shows the formula SI = (P × R × T) / 100 with the numbers filled in.</td></tr>
+            <tr><th scope="row" data-no="2">Compound Interest Lab</th><td>Calculates compound interest and the total amount for yearly, half-yearly, quarterly or monthly compounding, and shows A = P × (1 + R/(100×n))<sup>(n×T)</sup> with the working.</td></tr>
+            <tr><th scope="row" data-no="3">Compare SI vs CI</th><td>Places simple and compound interest side by side for the same P, R, T and frequency, reports the extra (CI − SI), names a winner, and explains that last year’s interest starts earning interest when money is compounded.</td></tr>
+            <tr><th scope="row" data-no="4">Year-by-Year Table</th><td>Prints SI amount, CI amount and the gap for each whole year, so the growing difference is visible. The table is limited to 30 rows.</td></tr>
+            <tr><th scope="row" data-no="5">Goal Check</th><td>Asks for a target amount, then reports whether the SI amount and the CI amount each reach it.</td></tr>
+            <tr><th scope="row" data-no="6">What-If +1%</th><td>Recalculates the compound-interest amount at the rate you entered and at one percentage point higher, and shows the difference.</td></tr>
+            <tr><th scope="row" data-no="7">Years to Double (Rule of 72)</th><td>Estimates how many years money takes to double using 72 / R, and notes that the Rule of 72 is a shortcut, not an exact result.</td></tr>
+            <tr><th scope="row" data-no="8">Story Mode</th><td>Explains in plain language why compound interest beats simple interest: simple interest is like a fixed salary, while compound interest puts last year’s interest back to work. The extra is not a rounding error.</td></tr>
+            <tr><th scope="row" data-no="9">Save Report</th><td>Writes <code>rupeeclarity_report.txt</code> with P, R, T, compounding frequency, SI, CI and the extra. In this browser version, use <b>Download report</b> afterwards to save the file to your device.</td></tr>
+            <tr><th scope="row" data-no="10">Formula Vault</th><td>Lists every formula the program uses (simple interest, compound interest and the Rule of 72) and the meaning of P, R, T and n.</td></tr>
+            <tr><th scope="row" data-no="11">About</th><td>Shows the project card: Prafull Joshi, Class Roll No. 43, BCA-I, session 2026–27, guide Ms. Shivani Sisodia, course Programming in C Lab (BCA-C112), Uttaranchal School of Computing Sciences, Uttaranchal University, Dehradun.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec reveal" id="try" aria-labelledby="try-title">
+      <header class="sec-head"><span class="sec-no">Section 4</span><h2 id="try-title">Run it in your browser</h2></header>
+      <div class="sec-body">
+        <p>This is the original C program compiled to WebAssembly. It runs on your device: nothing is installed and nothing is sent anywhere. Click the terminal and type, or use the box and buttons below, which suit a phone.</p>
 
         <div class="run-toolbar">
           <button id="restart" type="button" class="btn">Restart</button>
           <button id="download" type="button" class="btn" disabled title="Use menu option 9 to create the report first">Download report</button>
         </div>
 
-        <section class="window" aria-label="RupeeClarity terminal">
-          <div class="titlebar">
-            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-            <span class="wtitle">rupeeclarity — running in your browser</span>
+        <section class="term-frame" aria-label="RupeeClarity terminal">
+          <div class="term-bar">
+            <span class="wtitle">rupeeclarity, running in your browser</span>
             <span id="status" class="status">Loading…</span>
           </div>
           <div id="terminal" role="application" aria-label="Program output. Type your answer and press Enter."></div>
@@ -80,11 +238,11 @@
           <label for="line" class="sr-only">Your input</label>
           <input id="line" name="line" type="text" inputmode="decimal" enterkeyhint="send"
                  placeholder="Type here, then Enter" autocapitalize="off" spellcheck="false">
-          <button type="submit" class="btn primary send">Enter ⏎</button>
+          <button type="submit" class="btn primary send">Enter</button>
         </form>
 
         <div class="chips" aria-label="Quick menu choices">
-          <button type="button" data-send="" class="chip wide">⏎ Continue</button>
+          <button type="button" data-send="" class="chip wide">Continue (Enter)</button>
           <button type="button" data-send="1" class="chip">1 SI</button>
           <button type="button" data-send="2" class="chip">2 CI</button>
           <button type="button" data-send="3" class="chip">3 Compare</button>
@@ -99,208 +257,175 @@
           <button type="button" data-send="0" class="chip">0 Exit</button>
         </div>
 
-        <p class="hint">Try <b>3</b> → <b>10000</b> → <b>10</b> → <b>2</b> → <b>1</b> (yearly compounding) to see why compound interest earns ₹100 more.</p>
+        <p class="hint">Try <b>3</b>, then <b>10000</b>, <b>10</b>, <b>2</b>, <b>1</b> (yearly compounding) to see why compound interest earns ₹100 more.</p>
       </div>
     </section>
 
-    <section class="paper" id="modules" aria-labelledby="modules-title">
-      <div class="section-inner">
-        <p class="section-kicker ink">Eleven modules</p>
-        <h2 id="modules-title">What the program can do</h2>
-        <p class="section-lead ink">Each module is a numbered choice on the main menu. Values are entered as principal (P) in rupees, rate (R) in percent, and time (T) in years. Compound interest modules also ask for a compounding frequency: yearly, half-yearly, quarterly or monthly.</p>
-        <ol class="modules">
-          <li>
-            <h3>Simple Interest Lab</h3>
-            <p>Calculates simple interest and the total amount, and shows the formula SI = (P × R × T) / 100 with the numbers filled in.</p>
-          </li>
-          <li>
-            <h3>Compound Interest Lab</h3>
-            <p>Calculates compound interest and the total amount for yearly, half-yearly, quarterly or monthly compounding, and shows A = P × (1 + R/(100×n))<sup>(n×T)</sup> with the working.</p>
-          </li>
-          <li>
-            <h3>Compare SI vs CI</h3>
-            <p>Places simple and compound interest side by side for the same P, R, T and frequency, reports the extra (CI − SI), names a winner, and explains that last year’s interest starts earning interest when money is compounded.</p>
-          </li>
-          <li>
-            <h3>Year-by-Year Table</h3>
-            <p>Prints SI amount, CI amount and the gap for each whole year, so the growing difference is visible. The table is limited to 30 rows.</p>
-          </li>
-          <li>
-            <h3>Goal Check</h3>
-            <p>Asks for a target amount, then reports whether the SI amount and the CI amount each reach it.</p>
-          </li>
-          <li>
-            <h3>What-If +1%</h3>
-            <p>Recalculates the compound-interest amount at the rate you entered and at one percentage point higher, and shows the difference.</p>
-          </li>
-          <li>
-            <h3>Years to Double / Rule of 72</h3>
-            <p>Estimates how many years money takes to double using 72 / R, and notes that the Rule of 72 is a shortcut, not an exact result.</p>
-          </li>
-          <li>
-            <h3>Story Mode</h3>
-            <p>Explains in plain language why compound interest beats simple interest: simple interest is like a fixed salary, while compound interest puts last year’s interest back to work. The extra is not a rounding error.</p>
-          </li>
-          <li>
-            <h3>Save Report</h3>
-            <p>Writes <code>rupeeclarity_report.txt</code> with P, R, T, compounding frequency, SI, CI and the extra. In this browser version, use <strong>Download report</strong> afterwards to save the file to your device.</p>
-          </li>
-          <li>
-            <h3>Formula Vault</h3>
-            <p>Lists every formula the program uses — simple interest, compound interest, and the Rule of 72 — and the meaning of P, R, T and n.</p>
-          </li>
-          <li>
-            <h3>About</h3>
-            <p>Shows the project card: Prafull Joshi, Class Roll No. 43, BCA-I, session 2026–27, guide Ms. Shivani Sisodia, course Programming in C Lab (BCA-C112), Uttaranchal School of Computing Sciences, Uttaranchal University, Dehradun.</p>
-          </li>
-        </ol>
+    <section class="sec reveal" id="output" aria-labelledby="output-title">
+      <header class="sec-head"><span class="sec-no">Section 5</span><h2 id="output-title">Sample output</h2></header>
+      <div class="sec-body">
+        <p>Captured from the program built with <code>gcc -std=c99</code>, using P = 10000, R = 10, T = 2 and yearly compounding. The typed answers are shown after each prompt. The menu banner is left out.</p>
+        <figure>
+          <pre class="out" tabindex="0"><code>============================================================
+           RUPEECLARITY - COMPARE SI AND CI
+============================================================
+
+Enter Principal (P) in Rs: 10000
+Enter Rate of Interest (R) in %: 10
+Enter Time (T) in years: 2
+
+Compounding frequency:
+1. Yearly     (n = 1)
+2. Half-yearly (n = 2)
+3. Quarterly  (n = 4)
+4. Monthly    (n = 12)
+Enter choice (1-4): 1
+
+--- Comparison ---
+Simple Interest     : Rs 2000.00
+SI Amount           : Rs 12000.00
+Compound Interest   : Rs 2100.00
+CI Amount           : Rs 12100.00
+Extra (CI - SI)     : Rs 100.00
+Winner              : Compound Interest
+
+Reason: Last year's interest starts earning interest in compounding.</code></pre>
+          <figcaption><b>Output 1.</b> Module 3, Compare SI vs CI.</figcaption>
+        </figure>
+        <figure>
+          <pre class="out" tabindex="0"><code>============================================================
+           RUPEECLARITY - YEAR-BY-YEAR TABLE
+============================================================
+
+(same inputs: P = 10000, R = 10, T = 2, yearly)
+
+Year | SI Amount     | CI Amount     | Gap
+-----|---------------|---------------|--------
+   1 | Rs   11000.00 | Rs   11000.00 | Rs 0.00
+   2 | Rs   12000.00 | Rs   12100.00 | Rs 100.00</code></pre>
+          <figcaption><b>Output 2.</b> Module 4, Year-by-Year Table. It asks the same four questions as module 3; the table is limited to 30 rows.</figcaption>
+        </figure>
+        <figure>
+          <pre class="out" tabindex="0"><code>RUPEECLARITY REPORT
+===================
+
+Principal (P) : Rs 10000.00
+Rate (R)      : 10.00%
+Time (T)      : 2.00 years
+Compounding n : 1
+
+Simple Interest   : Rs 2000.00
+SI Amount         : Rs 12000.00
+Compound Interest : Rs 2100.00
+CI Amount         : Rs 12100.00
+Extra (CI - SI)   : Rs 100.00
+
+Generated by RupeeClarity - USCS, Uttaranchal University</code></pre>
+          <figcaption><b>Output 3.</b> The file written by module 9, <a href="https://github.com/PrafullJ0shi/RupeeClarity/blob/main/samples/sample_report.txt"><code>samples/sample_report.txt</code></a>.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="paper example" id="example" aria-labelledby="example-title">
-      <div class="section-inner">
-        <p class="section-kicker ink">The classic example</p>
-        <h2 id="example-title">Why compound interest earns ₹100 more</h2>
-        <p class="section-lead ink">Principal ₹10,000 at 10% per annum for 2 years, compounded yearly — the output of module 3, Compare SI vs CI.</p>
-        <div class="table-wrap" tabindex="0">
-          <table>
-            <caption>Comparison for P = ₹10,000, R = 10%, T = 2 years, yearly compounding</caption>
-            <thead>
-              <tr>
-                <th scope="col">Quantity</th>
-                <th scope="col">Simple Interest</th>
-                <th scope="col">Compound Interest</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Interest earned</th>
-                <td>₹2,000.00</td>
-                <td>₹2,100.00</td>
-              </tr>
-              <tr>
-                <th scope="row">Final amount</th>
-                <td>₹12,000.00</td>
-                <td>₹12,100.00</td>
-              </tr>
-              <tr class="highlight">
-                <th scope="row">Extra from compounding</th>
-                <td>—</td>
-                <td>₹100.00</td>
-              </tr>
-            </tbody>
-          </table>
+    <section class="sec reveal" id="figures" aria-labelledby="figures-title">
+      <header class="sec-head"><span class="sec-no">Section 6</span><h2 id="figures-title">Screenshots and demo</h2></header>
+      <div class="sec-body">
+        <p>Captured from the compiled C program running in a terminal.</p>
+        <div class="shots">
+          <figure>
+            <img src="assets/01_main_menu.png" alt="Terminal screenshot of the RupeeClarity main menu, listing modules 1 to 11 and Exit." width="898" height="684" loading="lazy">
+            <figcaption><b>Figure 2.</b> Main menu.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/02_compare_si_ci.png" alt="Terminal screenshot of Compare SI and CI for Rs 10,000 at 10% over 2 years, showing simple interest Rs 2,000.00, compound interest Rs 2,100.00, and extra Rs 100.00." width="950" height="864" loading="lazy">
+            <figcaption><b>Figure 3.</b> Compare SI and CI.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/03_year_by_year_table.png" alt="Terminal screenshot of the year-by-year table, with columns for year, SI amount, CI amount, and the gap." width="898" height="954" loading="lazy">
+            <figcaption><b>Figure 4.</b> Year-by-year table.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/04_rule_of_72.png" alt="Terminal screenshot of the Years to Double module, showing the Rule of 72 shortcut." width="898" height="384" loading="lazy">
+            <figcaption><b>Figure 5.</b> Years to double (Rule of 72).</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/05_report_file.png" alt="Screenshot of a saved rupeeclarity_report.txt file listing principal, rate, time, simple and compound interest, and the extra amount." width="898" height="534" loading="lazy">
+            <figcaption><b>Figure 6.</b> Saved report file.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/06_about.png" alt="Terminal screenshot of the About project card, showing Prafull Joshi, class roll number 43, guide Ms. Shivani Sisodia, and Uttaranchal School of Computing Sciences." width="911" height="714" loading="lazy">
+            <figcaption><b>Figure 7.</b> About / project card.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="assets/chart_si_vs_ci.png" alt="Chart comparing the growth of simple interest and compound interest over time." width="1400" height="800" loading="lazy">
+            <figcaption><b>Figure 8.</b> Simple vs compound interest over time.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="assets/chart_compounding_frequency.png" alt="Chart comparing yearly, half-yearly, quarterly and monthly compounding." width="1400" height="760" loading="lazy">
+            <figcaption><b>Figure 9.</b> Effect of compounding frequency.</figcaption>
+          </figure>
         </div>
-        <p class="example-note">The extra ₹100 is not a rounding error: it is the first year’s ₹1,000 interest earning 10% in the second year.</p>
-      </div>
-    </section>
 
-    <section class="paper shots" id="screenshots" aria-labelledby="shots-title">
-      <div class="section-inner">
-        <p class="section-kicker ink">From a real session</p>
-        <h2 id="shots-title">Screenshots</h2>
-        <p class="section-lead ink">Captured from the compiled C program running in a terminal.</p>
-        <ul class="gallery">
-          <li>
-            <figure>
-              <img src="assets/01_main_menu.png" alt="Terminal screenshot of the RupeeClarity main menu, listing modules 1 to 11 and Exit." width="898" height="684">
-              <figcaption>Main menu</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="assets/02_compare_si_ci.png" alt="Terminal screenshot of Compare SI and CI for Rs 10,000 at 10% over 2 years, showing simple interest Rs 2,000.00, compound interest Rs 2,100.00, and extra Rs 100.00." width="950" height="864">
-              <figcaption>Compare SI and CI</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="assets/03_year_by_year_table.png" alt="Terminal screenshot of the year-by-year table, with columns for year, SI amount, CI amount, and the gap." width="898" height="954">
-              <figcaption>Year-by-year table</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="assets/04_rule_of_72.png" alt="Terminal screenshot of the Years to Double module, showing the Rule of 72 shortcut." width="898" height="384">
-              <figcaption>Years to double (Rule of 72)</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="assets/05_report_file.png" alt="Screenshot of a saved rupeeclarity_report.txt file listing principal, rate, time, simple and compound interest, and the extra amount." width="898" height="534">
-              <figcaption>Saved report file</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="assets/06_about.png" alt="Terminal screenshot of the About project card, showing Prafull Joshi, class roll number 43, guide Ms. Shivani Sisodia, and Uttaranchal School of Computing Sciences." width="911" height="714">
-              <figcaption>About / project card</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="assets/chart_si_vs_ci.png" alt="Chart comparing the growth of simple interest and compound interest over time." width="1400" height="800">
-              <figcaption>Simple vs compound interest</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="assets/chart_compounding_frequency.png" alt="Chart comparing yearly, half-yearly, quarterly and monthly compounding." width="1400" height="760">
-              <figcaption>Compounding frequency</figcaption>
-            </figure>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="paper demo" id="demo" aria-labelledby="demo-title">
-      <div class="section-inner">
-        <p class="section-kicker ink">Walkthrough</p>
-        <h2 id="demo-title">Demo video</h2>
-        <p class="section-lead ink">A real terminal session of the compiled program (8 minutes 47 seconds, 1080p). It shows the build, every module from 1 to 11, the saved report file, input validation and exit.</p>
+        <h3>Demo video</h3>
+        <p>A real terminal session of the compiled program, 8 minutes 47 seconds at 1080p. It shows the build, every module from 1 to 11, the saved report file, input validation and exit.</p>
         <div class="video-wrap">
           <video controls preload="none" playsinline poster="assets/demo-poster.jpg" width="1280" height="720">
             <source src="assets/RupeeClarity_Demo.mp4" type="video/mp4">
             <a href="assets/RupeeClarity_Demo.mp4">Download the demo video (MP4, 6.2&nbsp;MB)</a>
           </video>
         </div>
-        <p class="video-fallback">If the player does not start, <a href="assets/RupeeClarity_Demo.mp4">download the MP4</a> or watch it on <a href="https://github.com/PrafullJ0shi/RupeeClarity/blob/main/docs/demo/RupeeClarity_Demo.mp4" target="_blank" rel="noopener">GitHub</a>.</p>
+        <p class="caption-note">If the player does not start, <a href="assets/RupeeClarity_Demo.mp4">download the MP4</a> or watch it on <a href="https://github.com/PrafullJ0shi/RupeeClarity/blob/main/docs/demo/RupeeClarity_Demo.mp4">GitHub</a>.</p>
       </div>
     </section>
 
-    <section class="paper downloads" id="downloads" aria-labelledby="download-title">
-      <div class="section-inner">
-        <p class="section-kicker ink">Native builds</p>
-        <h2 id="download-title">Download</h2>
-        <p class="section-lead ink">Ready-to-run programs from the latest GitHub release. No compiler is needed. You can also keep using the browser version above.</p>
-        <ul class="downloads">
-          <li>
-            <a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-windows-x64.exe">Windows 10/11 (64-bit)</a>
-            <span>rupeeclarity-windows-x64.exe</span>
-          </li>
-          <li>
-            <a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-macos-universal">macOS 11+ (Apple Silicon and Intel)</a>
-            <span>rupeeclarity-macos-universal</span>
-          </li>
-          <li>
-            <a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-linux-x64">Linux x64</a>
-            <span>rupeeclarity-linux-x64</span>
-          </li>
-          <li>
-            <a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-linux-arm64">Linux ARM64</a>
-            <span>rupeeclarity-linux-arm64</span>
-          </li>
-          <li>
-            <a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-android-arm64">Android 64-bit (Termux)</a>
-            <span>rupeeclarity-android-arm64</span>
-          </li>
-          <li>
-            <a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-android-armv7">Android 32-bit (Termux)</a>
-            <span>rupeeclarity-android-armv7</span>
-          </li>
-        </ul>
-        <h3 class="subhead">Android via Termux</h3>
-        <p>Install <a href="https://f-droid.org/packages/com.termux/" target="_blank" rel="noopener">Termux from F-Droid</a> (the Play Store version is outdated), open it, and run this one-liner. It picks the 64-bit or 32-bit build for your phone.</p>
+    <section class="sec reveal" id="documents" aria-labelledby="documents-title">
+      <header class="sec-head"><span class="sec-no">Section 7</span><h2 id="documents-title">Documents</h2></header>
+      <div class="sec-body">
+        <p>The project report, documentation, synopsis and slides. They open in this site&rsquo;s own PDF reader, with page navigation, zoom and a download link. The latest report is marked.</p>
+        <p class="actions-row">
+          <a class="btn primary" href="reader.html?doc=report">Read the latest report</a>
+          <a class="btn" href="documents.html">Open the document list</a>
+        </p>
+        <table class="doc-table" id="doc-table">
+          <thead>
+            <tr><th scope="col">Document</th><th scope="col">Pages</th><th scope="col">Size</th><th scope="col">Open</th></tr>
+          </thead>
+          <tbody id="doc-rows">
+            <tr><td colspan="4">Loading the document list&hellip; Without JavaScript, open the <a href="docs/RupeeClarity_Project_Report.pdf">latest report PDF</a> or the <a href="documents.html">document list</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec reveal" id="build" aria-labelledby="build-title">
+      <header class="sec-head"><span class="sec-no">Section 8</span><h2 id="build-title">Build and download</h2></header>
+      <div class="sec-body">
+        <h3>Build from source</h3>
+        <p>Linux and macOS, with any C compiler and the math library:</p>
+        <pre class="out" tabindex="0"><code>gcc src/rupeeclarity.c -o rupeeclarity -lm
+./rupeeclarity</code></pre>
+        <p>Strict build, and the scripted tests of every module and the invalid-input cases:</p>
+        <pre class="out" tabindex="0"><code>gcc -std=c99 -Wall -Wextra src/rupeeclarity.c -o rupeeclarity -lm
+python3 tests/test_cli.py ./rupeeclarity</code></pre>
+        <p>Windows with MinGW-w64: <code>gcc src\rupeeclarity.c -o rupeeclarity.exe -lm</code>, then <code>rupeeclarity.exe</code>. Module 9 writes <code>rupeeclarity_report.txt</code> in the current folder.</p>
+        <p>The browser version needs <a href="https://emscripten.org/docs/getting_started/downloads.html">Emscripten</a> on your PATH: <code>bash web/build.sh</code> rebuilds <code>web/rupeeclarity.js</code> and <code>web/rupeeclarity.wasm</code>. To try it locally, run <code>python3 -m http.server -d web 8000</code> and open <a href="http://localhost:8000">localhost:8000</a>. You can also <a href="https://codespaces.new/PrafullJ0shi/RupeeClarity">open the repository in GitHub Codespaces</a>.</p>
+
+        <h3>Download a ready-to-run program</h3>
+        <p>From the <a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest">latest GitHub release</a>. No compiler is needed. The programs are not code-signed, so Windows SmartScreen and macOS Gatekeeper show a warning the first time.</p>
+        <table class="rtable os-table">
+          <caption>Table 4. Release files</caption>
+          <thead><tr><th scope="col">Platform</th><th scope="col">File</th></tr></thead>
+          <tbody>
+            <tr><td>Windows 10/11 (64-bit)</td><td><a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-windows-x64.exe">rupeeclarity-windows-x64.exe</a></td></tr>
+            <tr><td>macOS 11+ (Apple Silicon and Intel)</td><td><a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-macos-universal">rupeeclarity-macos-universal</a></td></tr>
+            <tr><td>Linux x64</td><td><a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-linux-x64">rupeeclarity-linux-x64</a></td></tr>
+            <tr><td>Linux ARM64</td><td><a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-linux-arm64">rupeeclarity-linux-arm64</a></td></tr>
+            <tr><td>Android 64-bit (Termux)</td><td><a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-android-arm64">rupeeclarity-android-arm64</a></td></tr>
+            <tr><td>Android 32-bit (Termux)</td><td><a href="https://github.com/PrafullJ0shi/RupeeClarity/releases/latest/download/rupeeclarity-android-armv7">rupeeclarity-android-armv7</a></td></tr>
+          </tbody>
+        </table>
+
+        <h3>Android through Termux</h3>
+        <p>Install <a href="https://f-droid.org/packages/com.termux/">Termux from F-Droid</a> (the Play Store version is outdated), open it, and run this one-liner. It picks the 64-bit or 32-bit build for your phone.</p>
         <div class="install">
           <pre><code id="install-cmd">curl -fsSL https://raw.githubusercontent.com/PrafullJ0shi/RupeeClarity/main/install.sh | bash</code></pre>
           <button type="button" id="copy-install" class="btn">Copy</button>
@@ -309,28 +434,24 @@
       </div>
     </section>
 
-    <section class="paper documents" id="documents" aria-labelledby="docs-title">
-      <div class="section-inner">
-        <p class="section-kicker ink">Project files</p>
-        <h2 id="docs-title">Documents</h2>
-        <p class="section-lead ink">Submitted as part of this BCA-I mini project. Read them here in the site's own PDF reader, or <a href="documents.html">see all documents</a>.</p>
-        <ul class="doc-list">
-          <li><a href="reader.html?doc=report">Project report (PDF, new format)</a></li>
-          <li><a href="reader.html?doc=documentation">Project documentation (PDF)</a></li>
-          <li><a href="reader.html?doc=synopsis">Synopsis (PDF)</a></li>
-          <li><a href="reader.html?doc=presentation">Presentation (PDF)</a></li>
+    <section class="sec reveal" id="limits" aria-labelledby="limits-title">
+      <header class="sec-head"><span class="sec-no">Section 9</span><h2 id="limits-title">Limitations</h2></header>
+      <div class="sec-body">
+        <ul>
+          <li>The year table uses whole years only and is capped at 30 rows.</li>
+          <li>The <code>≈</code> sign in the Formula Vault may display incorrectly in older Windows consoles that are not set to UTF-8.</li>
+          <li>Module 9 overwrites <code>rupeeclarity_report.txt</code> each time; it keeps only the latest calculation. In the browser version the file lives in a temporary sandbox, so use <b>Download report</b> to keep it.</li>
+          <li>The downloadable programs are not code-signed.</li>
         </ul>
+        <p>Planned work is listed in the <a href="https://github.com/PrafullJ0shi/RupeeClarity#roadmap">roadmap</a> in the README. The program&rsquo;s details are in the <a href="https://github.com/PrafullJ0shi/RupeeClarity/blob/main/CHANGELOG.md">changelog</a>.</p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="section-inner">
+  <footer class="site-foot">
+    <div class="site-foot-inner">
       <p>Prafull Joshi, BCA-I, Class Roll No. 43, Uttaranchal School of Computing Sciences, Uttaranchal University. Guide: Ms. Shivani Sisodia.</p>
-      <p>
-        <a href="https://github.com/PrafullJ0shi/RupeeClarity" target="_blank" rel="noopener">github.com/PrafullJ0shi/RupeeClarity</a>
-        · <a href="https://github.com/PrafullJ0shi/RupeeClarity/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
-      </p>
+      <p><a href="documents.html">Documents</a> · <a href="reader.html?doc=report">Latest report</a> · <a href="https://github.com/PrafullJ0shi/RupeeClarity">Source on GitHub</a> · <a href="https://github.com/PrafullJ0shi/RupeeClarity/blob/main/LICENSE">MIT licence</a></p>
     </div>
   </footer>
 
@@ -339,5 +460,7 @@
   <script src="rupeeclarity.js"></script>
   <script src="app.js"></script>
   <script src="site.js"></script>
+  <script src="documents.js" defer></script>
+  <script src="reveal.js" defer></script>
 </body>
 </html>

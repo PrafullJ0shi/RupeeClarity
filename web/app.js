@@ -18,8 +18,10 @@
     fontSize: 15,
     scrollback: 5000,
     theme: {
-      background: "#0d1117", foreground: "#e6edf3", cursor: "#34d399",
-      selectionBackground: "#1f6f5088", green: "#34d399", brightGreen: "#6ee7b7"
+      background: "#FFFFFF", foreground: "#161616", cursor: "#9E2B1E", cursorAccent: "#FFFFFF",
+      selectionBackground: "rgba(158, 43, 30, 0.22)",
+      black: "#161616", red: "#9E2B1E", green: "#161616", yellow: "#55524B",
+      blue: "#161616", magenta: "#161616", cyan: "#161616", white: "#55524B"
     }
   });
   var fit = new FitAddon.FitAddon();
@@ -136,7 +138,7 @@
     session.ended = true;
     refreshDownload();
     setStatus("Ended", "ended");
-    term.write("\r\n\x1b[33m[Program finished. Press Enter or tap Restart to run it again.]\x1b[0m\r\n");
+    term.write("\r\n[Program finished. Press Enter or tap Restart to run it again.]\r\n");
   }
 
   function startSession() {

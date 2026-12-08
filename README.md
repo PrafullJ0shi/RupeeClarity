@@ -244,12 +244,13 @@ RupeeClarity/
 ├── src/
 │   └── rupeeclarity.c            # complete program (single file)
 ├── web/                          # browser version (WebAssembly + xterm.js)
-│   ├── index.html, app.js, style.css
+│   ├── index.html, app.js, site.js, reveal.js   # home page and terminal
 │   ├── rupeeclarity.js, rupeeclarity.wasm   # built by web/build.sh
 │   ├── build.sh
 │   ├── documents.html, documents.js   # document list
 │   ├── reader.html, reader.js    # in-house PDF reader (pdf.js, vendored)
-│   ├── docs.css, documents.json  # reader styles and document list
+│   ├── site.css, home.css, docs.css      # shared tokens and nav, home, documents/reader
+│   ├── documents.json                    # document list
 │   ├── fonts/                    # Source Serif Pro, IBM Plex Sans (OFL)
 │   └── vendor/                   # xterm.js (MIT), pdf.js (Apache-2.0)
 ├── tests/
