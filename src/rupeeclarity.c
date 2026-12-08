@@ -1,5 +1,5 @@
 /*
- * RupeeClarity: Intelligent Interest Simulation and Wealth Explanation System
+ * RupeeClarity: Interest Simulation and Wealth Explanation System
  * Mini Project for BCA-I, Programming in C Lab (BCA-C112)
  * Uttaranchal School of Computing Sciences, Uttaranchal University, Dehradun
  *
@@ -413,7 +413,7 @@ void module_formulas(void) {
 /* Module 11: About / Project Card */
 void module_about(void) {
     print_header("ABOUT RUPEECLARITY");
-    printf("Project : RupeeClarity - Intelligent Interest Simulation\n");
+    printf("Project : RupeeClarity - Interest Simulation\n");
     printf("          and Wealth Explanation System\n\n");
     printf("Submitted by : Prafull Joshi\n");
     printf("Class Roll No: 43\n");
@@ -438,7 +438,7 @@ int main(void) {
         clear_screen();
         printf("============================================================\n");
         printf("                  R U P E E C L A R I T Y\n");
-        printf("     Intelligent Interest Simulation & Wealth Explanation\n");
+        printf("      Interest Simulation & Wealth Explanation System\n");
         printf("============================================================\n");
         printf("USCS  ·  BCA-I  ·  2026-27\n\n");
         printf("  1. Simple Interest Lab\n");
